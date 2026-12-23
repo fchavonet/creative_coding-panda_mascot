@@ -35,6 +35,7 @@ The project is still a work in progress, with further visual improvements and fe
 | `index.html` | Main HTML structure containing the mascot and interface elements.                                        |
 | `style.css`  | Custom styles, theme adjustments, and the mascot's ground shadow.                                        |
 | `script.js`  | JavaScript logic handling mouse tracking, facial expressions, image preloading, and responsive behavior. |
+| `LICENSE`    | Defines the terms and conditions for using, modifying, and distributing the project.                     |
 | `README.md`  | The README file you are currently reading 😉.                                                            |
 
 ## Installation & Usage
